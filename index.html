@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Privacy: Website Google Search mein nahi dikhegi -->
+    <meta name="robots" content="noindex, nofollow">
+    <title>Parmeshwar Giri Goswami | Logistics & Operations Leader (UAE)</title>
+    <script src="https://cloudflare.com"></script>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: radial-gradient(circle at 15% 15%, #0f172a, #1e293b 45%, #050811 100%);
+            color: #f8fafc;
+            min-height: 100vh;
+            padding: 30px 15px;
+            overflow-x: hidden;
+        }
+
+        /* 3D Password Lock Overlay */
+        #lock-screen {
+            position: fixed;
+            inset: 0;
+            background: radial-gradient(circle at center, #0f172a, #020617);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .lock-box {
+            background: rgba(30, 41, 59, 0.85);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            border-radius: 24px;
+            padding: 35px 25px;
+            max-width: 380px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.8);
+        }
+        .lock-box h2 { font-size: 22px; margin-bottom: 8px; color: #38bdf8; }
+        .lock-box p { font-size: 13.5px; color: #94a3b8; margin-bottom: 20px; }
+        .lock-input {
+            width: 100%;
+            padding: 13px 16px;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.2);
+            background: rgba(15, 23, 42, 0.9);
+            color: #fff;
+            font-size: 15px;
+            text-align: center;
+            margin-bottom: 14px;
+            outline: none;
+        }
+        .lock-input:focus { border-color: #38bdf8; }
+        .lock-btn {
+            width: 100%;
+            padding: 13px;
+            border: none;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #2563eb, #0284c7);
+            color: #fff;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 6px 0 #1e3a8a;
+        }
+        .lock-btn:active { transform: translateY(3px); box-shadow: 0 3px 0 #1e3a8a; }
+        #err-msg { color: #f87171; font-size: 13px; margin-top: 10px; display: none; }
+
+        /* Main Content Hidden Until Unlocked */
+        #main-site { display: none; }
+
+        /* 3D Background Lighting Orbs */
+        .orb {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(100px);
+            z-index: -1;
+            animation: pulseOrb 10s infinite alternate ease-in-out;
+        }
+        .orb-blue { width: 380px; height: 380px; background: rgba(14, 165, 233, 0.25); top: -80px; left: -80px; }
+        .orb-emerald { width: 380px; height: 380px; background: rgba(16, 185, 129, 0.22); bottom: -80px; right: -80px; animation-delay: 3s; }
+
+        @keyframes pulseOrb {
+            0% { transform: scale(1) translate(0, 0); }
+            100% { transform: scale(1.15) translate(25px, 25px); }
+        }
+
+        .container { max-width: 850px; margin: 0 auto; }
+
+        .hero-3d {
+            background: linear-gradient(145deg, rgba(255,255,255,0.09), rgba(255,255,255,0.03));
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 26px;
+            padding: 40px 30px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255,255,255,0.25);
+            transform-style: preserve-3d;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            margin-bottom: 26px;
+        }
+
+        .avatar-3d {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            padding: 5px;
+            background: linear-gradient(135deg, #38bdf8, #10b981, #818cf8);
+            box-shadow: 0 20px 40px rgba(14, 165, 233, 0.45);
+            transform: translateZ(45px);
+            margin-bottom: 18px;
+        }
+
+        .avatar-3d img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #0f172a;
+            background: #1e293b;
+        }
+
+        .hero-3d h1 {
+            font-size: 32px;
+            font-weight: 800;
+            background: linear-gradient(to right, #ffffff, #bae6fd);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            transform: translateZ(35px);
+        }
+
+        .target-roles {
+            font-size: 16px;
+            font-weight: 600;
+            color: #38bdf8;
+            margin-top: 6px;
+            transform: translateZ(25px);
+        }
+
+        .badges-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 16px;
+            transform: translateZ(30px);
+        }
+
+        .pill-badge {
+            padding: 7px 16px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 600;
+            background: rgba(16, 185, 129, 0.16);
+            border: 1px solid rgba(16, 185, 129, 0.5);
+            color: #34d399;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        .pill-badge.blue {
+            background: rgba(56, 189, 248, 0.16);
+            border-color: rgba(56, 189, 248, 0.5);
+            color: #7dd3fc;
+        }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .metric-card {
+            background: rgba(30, 41, 59, 0.75);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 18px;
+            padding: 20px 15px;
+            text-align: center;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.45);
+            transform-style: preserve-3d;
+        }
+
+        .metric-num { font-size: 26px; font-weight: 800; color: #38bdf8; transform: translateZ(25px); }
+        .metric-label { font-size: 12.5px; color: #cbd5e1; margin-top: 4px; font-weight: 600; transform: translateZ(15px); }
+
+        .sec-head {
+            font-size: 18px;
+            font-weight: 800;
+            color: #f8fafc;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            margin: 30px 0 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-left: 4px solid #38bdf8;
+            padding-left: 12px;
+        }
+
+        .exp-card {
+            background: rgba(30, 41, 59, 0.65);
+            backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 20px;
+            padding: 24px;
+            margin-bottom: 18px;
+            box-shadow: 0 18px 35px rgba(0,0,0,0.45);
+            transform-style: preserve-3d;
+        }
+
+        .exp-card.current {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.18), rgba(30, 41, 59, 0.85));
+            border: 1px solid rgba(16, 185, 129, 0.5);
+        }
+
+        .exp-top {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 14px;
+            transform: translateZ(25px);
+        }
+
+        .logo-box {
+            width: 60px;
+            height: 60px;
+            min-width: 60px;
+            border-radius: 15px;
+            background: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 7px;
+            box-shadow: 0 12px 24px rgba(0,0,0,0.5), inset 0 -4px 8px rgba(0,0,0,0.15);
+            font-weight: 900;
+            text-align: center;
+        }
+
+        .logo-box img { max-width: 100%; max-height: 100%; object-fit: contain; }
+        .logo-ae { background: linear-gradient(135deg, #1d4ed8, #10b981); color: #fff; font-size: 20px; }
+        .logo-cipl { background: linear-gradient(135deg, #0284c7, #38bdf8); color: #fff; font-size: 16px; }
+        .logo-mlsu { background: linear-gradient(135deg, #d97706, #fbbf24); color: #0f172a; font-size: 15px; }
+
+        .role-title { font-size: 18px; font-weight: 700; color: #ffffff; }
+        .comp-title { font-size: 14.5px; font-weight: 600; color: #38bdf8; margin-top: 2px; }
+        .date-text { font-size: 13px; color: #94a3b8; margin-top: 2px; }
+
+        .active-tag {
+            background: #10b981;
+            color: #022c22;
+            font-size: 11px;
+            font-weight: 800;
+            padding: 4px 12px;
+            border-radius: 20px;
+            box-shadow: 0 0 15px rgba(16, 185, 129, 0.7);
+        }
+
+        .exp-list {
+            padding-left: 18px;
+            color: #cbd5e1;
+            font-size: 14.5px;
+            line-height: 1.65;
+            transform: translateZ(15px);
+        }
+        .exp-list li { margin-bottom: 6px; }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            transform: translateZ(20px);
+        }
+
+        .skill-chip {
+            background: rgba(14, 165, 233, 0.14);
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            color: #e0f2fe;
+            padding: 9px 15px;
+            border-radius: 12px;
+            font-size: 13.5px;
+            font-weight: 600;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+        }
+
+        .cta-3d {

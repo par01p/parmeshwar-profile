@@ -7,9 +7,10 @@ body{
   min-height:100vh;
   display:flex;
   flex-direction:column;
-  justify-content:space-between;
+  justify-content:flex-start;
   overflow-x:hidden;
   position:relative;
+  padding-bottom:40px;
 }
 body::before{
   content:"";
@@ -36,7 +37,7 @@ body::before{
 .navbar{
   width:100%;
   padding:14px 0;
-  background:rgba(3,10,24,0.82);
+  background:rgba(3,10,24,0.88);
   backdrop-filter:blur(24px);
   -webkit-backdrop-filter:blur(24px);
   border-bottom:1px solid rgba(56,189,248,0.35);
@@ -68,8 +69,7 @@ body::before{
   grid-template-columns:1fr;
   gap:clamp(24px,4vw,54px);
   align-items:center;
-  padding:clamp(24px,4vh,50px) 0;
-  margin:auto 0;
+  padding:28px 0 20px;
 }
 @media(min-width:768px){.hero-grid{grid-template-columns:1.2fr 0.8fr}}
 .pill-top{
@@ -162,7 +162,7 @@ body::before{
 }
 .m-num{font-size:clamp(22px,2.3vw,28px);font-weight:900;color:#fff}
 .m-lbl{font-size:clamp(12px,1vw,14px);color:#94a3b8;font-weight:700}
-.page-head{padding:clamp(24px,3.5vw,40px) 0 22px}
+.page-head{padding:26px 0 20px}
 .page-head h1{font-size:clamp(26px,3.2vw,40px);font-weight:900;color:#fff;display:flex;align-items:center;gap:12px;text-shadow:0 4px 18px rgba(0,0,0,0.65)}
 .page-head p{color:#94a3b8;font-size:clamp(14px,1.2vw,16px);margin-top:6px}
 .edu-grid{display:grid;grid-template-columns:1fr;gap:20px}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>Hobbies, Mindset & Direct Message | Parmeshwar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-glow"></div>
+<div class="wrap">
+  <div class="top-nav">
+    <div class="logo-txt">HOBBIES & DIRECT MESSAGE</div>
+    <div class="visa-badge">PAGE 4 OF 4</div>
+  </div>
+
+  <!-- Hobbies & Work Philosophy -->
+  <div class="card-3d gold-b">
+    <h2>🌟 Passions, Hobbies & Work Mindset</h2>
+    <ul class="list">
+      <li><strong>Passion for Work & AI Innovation:</strong> My biggest hobby is building value inside the company I work for and leveraging <strong>Artificial Intelligence (AI)</strong> to automate workflows and create smart solutions.</li>
+      <li><strong>Calm & Patient Problem Solver:</strong> I believe in solving every operational challenge with patience and precision—never rushing, always finding the right root-cause solution.</li>
+      <li><strong>Trusted by Senior Leadership:</strong> Through consistent hard work and ownership, I naturally earn the trust and appreciation of senior managers in every organization I join.</li>
+      <li><strong>Online Strategy & Esports Gaming:</strong> Prefer digital/online competitive games over physical sports to sharpen quick decision-making and strategic focus.</li>
+      <li><strong>Favorite Global Destinations:</strong> Deeply inspired by the modern innovation, safety, and growth opportunities in <strong>Dubai (UAE)</strong> and <strong>Poland (Europe)</strong>.</li>
+    </ul>
+  </div>
+
+  <!-- Interactive Direct Email Message Box -->
+  <div class="card-3d green-b">
+    <h2>✉️ Send Direct Message to My Email</h2>
+    <p style="font-size:13.5px;color:#cbd5e1;margin-bottom:12px">Write your message below. Clicking <strong>Send Message</strong> will immediately open your email app with your exact message pre-filled:</p>
+    <input type="text" id="senderName" class="msg-input" placeholder="Your Name / Company Name">
+    <textarea id="msgText" rows="4" class="msg-input" placeholder="Type your message here..."></textarea>
+    <button onclick="sendDirectMail()" class="btn-3d green" style="width:100%">🚀 Send Message via Email</button>
+  </div>
+
+  <!-- Microsoft Teams Connect -->
+  <div class="card-3d" style="text-align:center">
+    <h2>💬 Live Chat / Video Interview</h2>
+    <p style="font-size:13.5px;color:#cbd5e1;margin-bottom:12px">Connect directly on Microsoft Teams:</p>
+    <a href="https://live.com" target="_blank" class="btn-3d" style="width:100%">📹 Open Microsoft Teams</a>
+  </div>
+
+  <div class="nav-actions">
+    <a href="experience.html" class="btn-3d">← Companies</a>
+    <a href="index.html" class="btn-3d gold">🏠 Back to Intro</a>
+  </div>
+</div>
+
+<nav class="bottom-dock">
+  <a href="index.html" class="dock-item">👤 Intro</a>
+  <a href="education.html" class="dock-item">🎓 Education</a>
+  <a href="experience.html" class="dock-item">🏢 Companies</a>
+  <a href="lifestyle.html" class="dock-item active">🌟 Lifestyle</a>
+</nav>
+
+<script>
+function sendDirectMail(){
+  var name = document.getElementById('senderName').value || 'Visitor';
+  var msg = document.getElementById('msgText').value || 'Hello Parmeshwar, I visited your executive profile.';
+  var subject = encodeURIComponent('Message from ' + name + ' via Executive Website');
+  var body = encodeURIComponent(msg + '\n\nSent by: ' + name);
+  window.location.href = 'mailto:parmeshwargoswami544@://gmail.com' + subject + '&body=' + body;
+}
+</script>
+</body>
+</html>
